@@ -1,0 +1,16 @@
+﻿# UEFN / Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.VC.db
+*.VC.opendb
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+*.tmp
+
+# Local Codex state
+.codex/
